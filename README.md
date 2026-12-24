@@ -8,43 +8,72 @@ This machine automates drilling: the drill is driven by an Arduino controller in
 
 ## How it works
 
-The machine is built around an Arduino board that controls the drilling operation. Both the mechanical parts and the electronic parts were designed and built for this project, and the assembled machine was then tested as a complete system.
+The machine is built around an Arduino board that controls the drilling operation. The mechanical parts and the electronics were both built for this project, and the assembled machine was then tested as a complete system.
 
 Motion comes from three stepper motors, one each for the X, Y and Z axes, plus a DC motor that drives the drill.
 
-### Control architecture (typical for this design - to be confirmed)
+![The spindle running with the bit in the collet](images/cnc-spindle.gif)
 
-This is the standard architecture for a DIY CNC router of this kind, not a record of the exact parts used in this build:
+*The spindle running with the bit in the collet.*
 
-- An Arduino Uno carries a CNC shield, the common Protoneer-style board that holds the three stepper driver modules for the X, Y and Z motors.
-- GRBL firmware turns the Uno into a motion controller: it reads G-code and drives the stepper motors.
-- The G-code is produced on a computer and streamed to the board over USB by a sender program, such as Universal G-code Sender.
+### Design
 
-Confirmed for this build: the firmware was flashed onto the board with the Arduino IDE.
+The build follows the CNC 3018 DIY design, built from the `CNC_3018_DIY_Setup_by_picture` and `CNC3-3018Pro_assembly` documentation.
 
-TODO: confirm which of the above matches the actual build (the shield, the driver modules, and the sender program used).
+That design is built on an aluminium extrusion frame, with NEMA 17 stepper motors, lead screws and a DC spindle motor.
+
+### Electronics and control
+
+- An Arduino Uno with a CNC Shield stacked on top, carrying the stepper driver modules for the X, Y and Z motors.
+- GRBL runs on the Uno and turns it into a motion controller: it reads G-code and drives the stepper motors. The firmware was flashed onto the board with the Arduino IDE.
+- The G-code is produced on a computer and streamed to the board over USB with Universal Gcode Sender.
+
+Not recorded: the stepper driver model, and the shield version.
 
 ## Hardware and software
 
-The hardware was designed and built as part of this project: the mechanical structure and the electronics, with an Arduino board as the controller.
-
-- Controller: Arduino Uno
+- Controller: Arduino Uno with a CNC Shield carrying the stepper driver modules
 - Motion: three stepper motors, one each for the X, Y and Z axes, plus a DC motor that drives the drill
 - Motor drivers: stepper drivers (model not recorded)
-- Frame size and working area: not recorded
-- TODO: drill / spindle used
+- Frame: aluminium extrusion profile, as in the CNC 3018 design
+- Working area: not recorded
+- Spindle: DC motor driving the drill
 
 Software:
 
-- Firmware: flashed with the Arduino IDE
-- TODO: which firmware was used
-- TODO: software used to generate the tool path and send it to the machine
+- Firmware: GRBL, flashed with the Arduino IDE
+- Sender: Universal Gcode Sender
+
+## My contribution
+
+This was a five-person student team project. The work was shared across design, electrical, purchasing, assembly, testing and programming.
+
+My part of it:
+
+- **Electronics:** the Arduino Uno, the CNC shield and the stepper drivers, and getting GRBL onto the board.
+- **Electrical and power:** the wiring and the power supply.
+- **Programming:** the control side - GRBL, and sending the G-code with Universal Gcode Sender.
+- **Design:** contributed to the mechanical design.
 
 ## Repo contents
 
-- \`README.md\` - this overview.
+- `README.md` - this overview.
+- `images/cnc-router-build.jpg` - the machine.
+- `images/printed-carriage.jpg` - close-up of the printed carriage.
+- `images/cnc-spindle.gif` - the spindle running.
+- `cnc-router-exhibition.jpg` - the competition stand.
 
-TODO: add the firmware, CAD files, wiring diagrams and photos, then list them here.
+TODO: add the firmware, the CAD files and the wiring diagrams, then list them here.
+
+## Photos
+
+![The Eagle Team CNC router build](images/cnc-router-build.jpg)
+
+*The Eagle Team CNC router build.*
+
+![The workshop-machines exhibition stand where the project was presented](cnc-router-exhibition.jpg)
+
+*The workshop-machines exhibition stand where the project was presented, with the CNC Router poster.*
 
 ## How to run it
 
@@ -62,5 +91,9 @@ The team built it from A to Z - assembly, operation and testing - in two weeks.
 
 - The drill: a drill bit that would hold up could not be found.
 - The printed parts: the 3D-printed parts were too weak.
+
+![Close-up of the 3D-printed carriage, with the lead screw and the linear rod](images/printed-carriage.jpg)
+
+*The 3D-printed carriage: the lead screw, the linear rod and a shaft coupler, with the print layers visible.*
 
 Both are straightforward to fix: a stronger drill bit and a stronger printing material.
