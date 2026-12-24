@@ -20,9 +20,11 @@ Motion comes from three stepper motors, one each for the X, Y and Z axes, plus a
 
 ### Design
 
-The build follows the CNC 3018 DIY design, built from the \`CNC_3018_DIY_Setup_by_picture\` and \`CNC3-3018Pro_assembly\` documentation.
+The build follows the CNC 3018 DIY design, built from the \\\`CNC_3018_DIY_Setup_by_picture\\\` and \\\`CNC3-3018Pro_assembly\\\` documentation.
 
 That design is built on an aluminium extrusion frame, with NEMA 17 stepper motors, lead screws and a DC spindle motor.
+
+The working area is 300 x 180 mm - the bed the workpiece is mounted on.
 
 ### Electronics and control
 
@@ -38,7 +40,7 @@ Not recorded: the stepper driver model, and the shield version.
 - Motion: three stepper motors, one each for the X, Y and Z axes, plus a DC motor that drives the drill
 - Motor drivers: stepper drivers (model not recorded)
 - Frame: aluminium extrusion profile, as in the CNC 3018 design
-- Working area: not recorded
+- Working area: 300 x 180 mm (the bed the workpiece is mounted on)
 - Spindle: DC motor driving the drill
 
 Software:
@@ -59,11 +61,11 @@ My part of it:
 
 ## Repo contents
 
-- \`README.md\` - this overview.
-- \`images/cnc-router-build.jpg\` - the machine.
-- \`images/printed-carriage.jpg\` - close-up of the printed carriage.
-- \`images/cnc-spindle.gif\` - the spindle running.
-- \`cnc-router-exhibition.jpg\` - the competition stand.
+- \\\`README.md\\\` - this overview.
+- \\\`images/cnc-router-build.jpg\\\` - the machine.
+- \\\`images/printed-carriage.jpg\\\` - close-up of the printed carriage.
+- \\\`images/cnc-spindle.gif\\\` - the spindle running.
+- \\\`cnc-router-exhibition.jpg\\\` - the competition stand.
 
 TODO: add the firmware, the CAD files and the wiring diagrams, then list them here.
 
