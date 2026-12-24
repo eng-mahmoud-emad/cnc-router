@@ -12,7 +12,17 @@ The machine is built around an Arduino board that controls the drilling operatio
 
 Motion comes from three stepper motors, one each for the X, Y and Z axes, plus a DC motor that drives the drill.
 
-TODO: describe the control chain - how the Arduino drives the machine, and how a tool path is sent to it.
+### Control architecture (typical for this design - to be confirmed)
+
+This is the standard architecture for a DIY CNC router of this kind, not a record of the exact parts used in this build:
+
+- An Arduino Uno carries a CNC shield, the common Protoneer-style board that holds the three stepper driver modules for the X, Y and Z motors.
+- GRBL firmware turns the Uno into a motion controller: it reads G-code and drives the stepper motors.
+- The G-code is produced on a computer and streamed to the board over USB by a sender program, such as Universal G-code Sender.
+
+Confirmed for this build: the firmware was flashed onto the board with the Arduino IDE.
+
+TODO: confirm which of the above matches the actual build (the shield, the driver modules, and the sender program used).
 
 ## Hardware and software
 
@@ -21,12 +31,13 @@ The hardware was designed and built as part of this project: the mechanical stru
 - Controller: Arduino Uno
 - Motion: three stepper motors, one each for the X, Y and Z axes, plus a DC motor that drives the drill
 - Motor drivers: stepper drivers (model not recorded)
-- TODO: frame size and working area
+- Frame size and working area: not recorded
 - TODO: drill / spindle used
 
 Software:
 
-- TODO: firmware running on the Arduino
+- Firmware: flashed with the Arduino IDE
+- TODO: which firmware was used
 - TODO: software used to generate the tool path and send it to the machine
 
 ## Repo contents
@@ -41,10 +52,15 @@ TODO: assembly and wiring steps, and how to start a drilling job.
 
 ## Results
 
-The machine was tested as a complete system as part of the project.
+The machine worked very well.
 
-TODO: what was tested and what the outcome was (for example accuracy, speed, sample jobs).
+The project was entered in a university competition and won first place in the preparatory year (level zero).
+
+It was built from A to Z - assembly, operation and testing - in two weeks.
 
 ## What I would improve
 
-TODO: what I would change or add next.
+- The drill: I could not find a drill bit that would hold up.
+- The printed parts: the 3D-printed parts were too weak.
+
+Both are straightforward to fix: a stronger drill bit and a stronger printing material.
