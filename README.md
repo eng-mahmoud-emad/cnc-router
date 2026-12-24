@@ -20,7 +20,7 @@ Motion comes from three stepper motors, one each for the X, Y and Z axes, plus a
 
 ### Design
 
-The build follows the CNC 3018 DIY design, built from the \\\\\\\`CNC_3018_DIY_Setup_by_picture\\\\\\\` and \\\\\\\`CNC3-3018Pro_assembly\\\\\\\` documentation.
+The build follows the CNC 3018 DIY design, built from the `CNC_3018_DIY_Setup_by_picture` and `CNC3-3018Pro_assembly` documentation.
 
 That design is built on an aluminium extrusion frame, with NEMA 17 stepper motors, lead screws and a DC spindle motor.
 
@@ -61,11 +61,11 @@ My part of it:
 
 ## Repo contents
 
-- \\\\\\\`README.md\\\\\\\` - this overview.
-- \\\\\\\`images/cnc-router-build.jpg\\\\\\\` - the machine.
-- \\\\\\\`images/printed-carriage.jpg\\\\\\\` - close-up of the printed carriage.
-- \\\\\\\`images/cnc-spindle.gif\\\\\\\` - the spindle running.
-- \\\\\\\`cnc-router-exhibition.jpg\\\\\\\` - the competition stand.
+- `README.md` - this overview.
+- `images/cnc-router-build.jpg` - the machine.
+- `images/printed-carriage.jpg` - close-up of the printed carriage.
+- `images/cnc-spindle.gif` - the spindle running.
+- `cnc-router-exhibition.jpg` - the competition stand.
 
 ## Photos
 
