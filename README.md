@@ -66,6 +66,7 @@ My part of it:
 - `images/printed-carriage.jpg` - close-up of the printed carriage.
 - `images/cnc-spindle.gif` - the spindle running.
 - `cnc-router-exhibition.jpg` - the competition stand.
+- `images/team-at-the-competition.jpg` - the team at the competition.
 
 ## Photos
 
@@ -76,6 +77,10 @@ My part of it:
 ![The workshop-machines exhibition stand where the project was presented](cnc-router-exhibition.jpg)
 
 *The workshop-machines exhibition stand where the project was presented, with the CNC Router poster.*
+
+![The team at the university competition, with the machine and the project display](images/team-at-the-competition.jpg)
+
+*The team at the university competition, with the machine and the project display.*
 
 ## Not in this repo
 
