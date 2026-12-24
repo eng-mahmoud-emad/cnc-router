@@ -42,7 +42,7 @@ Software:
 
 ## Repo contents
 
-- `README.md` - this overview.
+- \`README.md\` - this overview.
 
 TODO: add the firmware, CAD files, wiring diagrams and photos, then list them here.
 
@@ -54,13 +54,13 @@ TODO: assembly and wiring steps, and how to start a drilling job.
 
 The machine worked very well.
 
-The project was entered in a university competition and won first place in the preparatory year (level zero).
+The project was a team build - Eagle Team, Faculty of Engineering, Sphinx University - entered in a university competition, where it won first place in the preparatory year (level zero).
 
-It was built from A to Z - assembly, operation and testing - in two weeks.
+The team built it from A to Z - assembly, operation and testing - in two weeks.
 
-## What I would improve
+## Lessons from the build
 
-- The drill: I could not find a drill bit that would hold up.
+- The drill: a drill bit that would hold up could not be found.
 - The printed parts: the 3D-printed parts were too weak.
 
 Both are straightforward to fix: a stronger drill bit and a stronger printing material.
