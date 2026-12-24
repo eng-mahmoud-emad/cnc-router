@@ -10,15 +10,17 @@ This machine automates drilling: the drill is driven by an Arduino controller in
 
 The machine is built around an Arduino board that controls the drilling operation. Both the mechanical parts and the electronic parts were designed and built for this project, and the assembled machine was then tested as a complete system.
 
+Motion comes from three stepper motors, one each for the X, Y and Z axes, plus a DC motor that drives the drill.
+
 TODO: describe the control chain - how the Arduino drives the machine, and how a tool path is sent to it.
 
 ## Hardware and software
 
 The hardware was designed and built as part of this project: the mechanical structure and the electronics, with an Arduino board as the controller.
 
-- TODO: Arduino model
-- TODO: motor type and number of motors
-- TODO: motor driver board
+- Controller: Arduino Uno
+- Motion: three stepper motors, one each for the X, Y and Z axes, plus a DC motor that drives the drill
+- Motor drivers: stepper drivers (model not recorded)
 - TODO: frame size and working area
 - TODO: drill / spindle used
 
